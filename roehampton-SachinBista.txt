@@ -1,0 +1,14 @@
+
+Software Development 2 - Lab 1
+
+Student Name: Sachin Bista
+
+University: University of Roehampton
+
+Module: Software Development 2
+
+Topic: Version Control and Developer Tools
+
+This file has been created as part of Lab 1 to practise using Git and GitHub.
+
+I have learned how to create a repository, clone a project, stage files, commit changes and push files to GitHub.
